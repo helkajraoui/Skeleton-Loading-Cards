@@ -1,0 +1,8 @@
+{
+  "series": "Skeleton Loading",
+  "part": "Part 4",
+  "repo": "github.com/helkajraoui/SkeletonLoading",
+  "viewport": { "w": 400, "h": 480 },
+  "coverTitle": "Skeleton loading<br><span>cards in pure CSS</span>",
+  "demoTitle": "<span>Content loaded</span><br>the skeleton fades away"
+}
