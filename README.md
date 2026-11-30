@@ -20,7 +20,7 @@ class and the real content shows. No duplicated HTML.
 
 ## Use it with real data
 
-`script.js` fakes a 2.5 second request with `setTimeout`. Replace that with
+`script.js` fakes a 2 second request with `setTimeout`. Replace that with
 your own `fetch()`, fill the cards, then remove the `loading` class:
 
 ```js
