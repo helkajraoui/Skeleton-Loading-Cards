@@ -5,7 +5,7 @@ Built with plain **HTML, CSS and JavaScript**. No libraries, no build step.
 
 <p>
   <img src="preview-loading.png" width="260" alt="Loading state" />
-  <img src="preview-loaded.png" width="260" alt="Loaded state" />
+  
 </p>
 
 ## How it works
