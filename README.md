@@ -4,6 +4,7 @@ Shimmering skeleton placeholders that turn into real content once it loads.
 Built with plain **HTML, CSS and JavaScript**. No libraries, no build step.
 
 <p>
+  <img src="preview-loaded.png" width="260" alt="Loaded state" />
   <img src="preview-loading.png" width="260" alt="Loading state" />
   
 </p>
